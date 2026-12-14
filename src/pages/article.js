@@ -7,6 +7,20 @@ import { icon } from '../components/icons.js';
 import { formatDate, escapeHtml } from '../lib/format.js';
 import notFound from './notFound.js';
 
+const MONTHS_IN_TEXT = 'января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря';
+
+/* Если материал начинается с даты («13 декабря 2026 года, ...»), буквица
+   увеличивала только первую цифру — «1» вырастала, а «3» оставалась мелкой.
+   Выделяем крупно всё число, а месяц и год оставляем обычным текстом. */
+const LEADING_DAY = new RegExp(`^(\\d{1,2})(?=\\s+(?:${MONTHS_IN_TEXT}))`, 'i');
+
+const bodyHtml = (paragraphs) => paragraphs.map((text, index) => {
+  if (index !== 0) return `<p>${text}</p>`;
+  const match = text.match(LEADING_DAY);
+  if (!match) return `<p>${text}</p>`;
+  return `<p class="has-dropnum"><span class="article__dropnum">${match[1]}</span>${text.slice(match[1].length)}</p>`;
+}).join('');
+
 export default (slug) => {
   const n = newsBySlug(slug);
   if (!n) return notFound();
@@ -42,7 +56,7 @@ export default (slug) => {
         <article class="article">
           ${n.image ? `<figure class="article__cover"><img src="${n.image}" alt="${n.title}"><figcaption>Фото: пресс-служба Находкинской епархии</figcaption></figure>` : ''}
           <div class="article__body">
-            ${n.body.map((p) => `<p>${p}</p>`).join('')}
+            ${bodyHtml(n.body)}
           </div>
 
           ${gallery.length ? `<div class="article__gallery">

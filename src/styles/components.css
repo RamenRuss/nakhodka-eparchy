@@ -496,7 +496,17 @@
   font-size: var(--fs-base);
 }
 
-.article__body > p:first-child::first-letter {
+.article__body > p:first-child:not(.has-dropnum)::first-letter {
+  float: left;
+  margin: 6px 10px 0 0;
+  font-family: var(--font-display);
+  font-size: 3.6em;
+  line-height: 0.8;
+  color: var(--c-accent);
+}
+
+/* Число в начале материала («13» в дате) — одной крупной буквицей */
+.article__dropnum {
   float: left;
   margin: 6px 10px 0 0;
   font-family: var(--font-display);
