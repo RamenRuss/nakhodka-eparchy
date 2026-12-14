@@ -13,7 +13,7 @@
    ========================================================================== */
 import { site } from '../data/site.js';
 
-const TIMEOUT = 20000;
+const TIMEOUT = 12000;
 const SUBJECT = `Сообщение с сайта «${site.shortName || site.name}»`;
 
 export const formsConfig = () => site.forms || {};

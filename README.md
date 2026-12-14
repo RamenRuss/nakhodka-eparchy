@@ -4,6 +4,8 @@
 
 Репозиторий: <https://github.com/RamenRuss/nakhodka-eparchy>. Новости с rpcne.ru подтягиваются автоматически — см. раздел «Автообновление новостей».
 
+**Сайт в сети:** <https://ramenruss.github.io/nakhodka-eparchy/> — обновляется сам при каждом изменении в репозитории и каждые 2 часа забирает новые новости. Открывается с телефона по этой ссылке.
+
 ## Стек
 
 - [Vite](https://vitejs.dev/) — сборка и dev-сервер
@@ -282,6 +284,8 @@ forms: {
 3. Включите Actions: вкладка **Actions** → разрешить workflows. Workflow `sync-news.yml` запускается каждые 2 часа и по кнопке **Run workflow**.
 
 Схема работы: GitHub Action забирает новости → коммитит `src/data/news-live.js` и фотографии → хостинг собирает сайт. Ничего держать включённым не нужно.
+
+Для этого репозитория всё уже настроено: GitHub Pages включён (Settings → Pages → Source: GitHub Actions), сайт — <https://ramenruss.github.io/nakhodka-eparchy/>.
 
 ### Ручная публикация
 
