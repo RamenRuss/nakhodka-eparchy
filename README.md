@@ -186,9 +186,9 @@ node scripts/build-galleries.mjs
 
 ```js
 forms: {
-  email: 'info-npeu@mail.ru', // FormSubmit: письма приходят сюда
-  accessKey: '',              // Web3Forms: бесплатный ключ с web3forms.com
-  endpoint: '',               // свой обработчик (Cloudflare Worker и т.п.)
+  email: 'romannakhodka2009@yandex.ru', // FormSubmit: письма приходят сюда
+  accessKey: '',                       // Web3Forms: бесплатный ключ с web3forms.com
+  endpoint: '',                        // свой обработчик (Cloudflare Worker и т.п.)
 },
 ```
 
