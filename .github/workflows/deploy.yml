@@ -1,12 +1,12 @@
 name: Сборка и публикация
 
-# Пересобирает сайт при каждом изменении в main и выкладывает на GitHub Pages.
+# Пересобирает сайт и выкладывает на GitHub Pages.
+# Запуск: вкладка Actions → «Сборка и публикация» → Run workflow.
+# Перед первым запуском: Settings → Pages → Source: GitHub Actions.
 # Если сайт развёрнут на Cloudflare Pages через подключение репозитория,
-# Cloudflare собирает его сам — этот workflow не обязателен.
+# Cloudflare собирает его сам — этот workflow не нужен.
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

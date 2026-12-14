@@ -2,6 +2,8 @@
 
 Готовый прототип нового сайта [Находкинской и Преображенской епархии](http://rpcne.ru/) (Приморский край). Содержимое, структура меню, новости, расписания, храмы и контакты взяты с действующего сайта епархии. Оформление отделено от данных: дизайн можно менять, не трогая тексты.
 
+Репозиторий: <https://github.com/RamenRuss/nakhodka-eparchy>. Новости с rpcne.ru подтягиваются автоматически — см. раздел «Автообновление новостей».
+
 ## Стек
 
 - [Vite](https://vitejs.dev/) — сборка и dev-сервер
@@ -32,6 +34,14 @@ nakhodka-eparchy/
 ├── index.html                  # HTML-оболочка, meta по умолчанию, noscript
 ├── package.json
 ├── vite.config.js
+├── .github/workflows/          # автообновление новостей и публикация
+│   ├── sync-news.yml           # каждые 2 часа: npm run sync → коммит
+│   └── deploy.yml              # сборка и публикация на GitHub Pages
+├── scripts/
+│   ├── sync-news.mjs           # загрузка новостей и фото с rpcne.ru
+│   ├── build-galleries.mjs     # сборка списка галерей по папкам
+│   ├── scrape-galleries.mjs    # разовый сбор фотографий
+│   └── serve.mjs               # статический сервер dist на 8080
 ├── public/
 │   ├── favicon.svg
 │   ├── robots.txt              # разрешает индексацию
@@ -42,20 +52,23 @@ nakhodka-eparchy/
     ├── router.js               # маршруты, SEO-мета, JSON-LD, фокус, 404
     ├── data/
     │   ├── content.json        # меню: main, eparchy, cathedral
-    │   ├── site.js             # «паспорт»: адрес, телефоны, епископ, соцсети
-    │   ├── news.js             # новости: даты, slug, тексты, изображения
+    │   ├── site.js             # «паспорт»: адрес, телефоны, епископ, формы
+    │   ├── news.js             # новости: кураторские + автоматические
+    │   ├── news-live.js        # новости с rpcne.ru (генерируется sync)
     │   ├── news-galleries.js   # фотографии к новостям (генерируется скриптом)
     │   ├── sections.js         # содержимое разделов в виде блоков
     │   ├── calendar.js         # церковный календарь на сегодня (текст Патриархии.ru)
     │   ├── media.js            # приходы, святыни, святые, галереи, расписание
     │   └── faq.js              # архив вопросов священнику (страница отключена)
     ├── lib/
-    │   └── format.js           # даты, склонения, экранирование
+    │   ├── format.js           # даты, склонения, экранирование
+    │   └── forms.js            # отправка форм (FormSubmit, Web3Forms, endpoint)
     ├── components/
     │   ├── layout.js           # шапка, меню, поиск, подвал, «наверх»
     │   ├── icons.js            # SVG-иконки, крест, иллюстрация собора
     │   ├── blocks.js           # рендерер типизированных блоков контента
     │   ├── news.js             # карточки и списки новостей
+    │   ├── forms.js            # форма обратной связи
     │   ├── ui.js               # шапка страницы, хлебные крошки, сайдбар
     │   └── interactions.js     # лайтбокс, копирование, плавный скролл
     ├── pages/
@@ -259,10 +272,12 @@ forms: {
    git push -u origin main
    ```
 
+   Для этого проекта репозиторий уже создан: `https://github.com/RamenRuss/nakhodka-eparchy`.
+
 2. Подключите репозиторий к хостингу:
 
    - **Cloudflare Pages** — Workers & Pages → Create → Pages → **Connect to Git**, выберите репозиторий. Build command: `npm run build`, output directory: `dist`.
-   - **GitHub Pages** — Settings → Pages → Source: **GitHub Actions**. Готовый workflow уже лежит в `.github/workflows/deploy.yml`.
+   - **GitHub Pages** — Settings → Pages → Source: **GitHub Actions**, затем вкладка Actions → «Сборка и публикация» → Run workflow. Готовый workflow уже лежит в `.github/workflows/deploy.yml`.
 
 3. Включите Actions: вкладка **Actions** → разрешить workflows. Workflow `sync-news.yml` запускается каждые 2 часа и по кнопке **Run workflow**.
 
