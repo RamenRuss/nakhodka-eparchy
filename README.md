@@ -277,7 +277,7 @@ forms: {
 2. Подключите репозиторий к хостингу:
 
    - **Cloudflare Pages** — Workers & Pages → Create → Pages → **Connect to Git**, выберите репозиторий. Build command: `npm run build`, output directory: `dist`.
-   - **GitHub Pages** — Settings → Pages → Source: **GitHub Actions**, затем вкладка Actions → «Сборка и публикация» → Run workflow. Готовый workflow уже лежит в `.github/workflows/deploy.yml`.
+   - **GitHub Pages** — Settings → Pages → Source: **GitHub Actions**. Сайт собирается и обновляется сам при каждом изменении в `main`; готовый workflow — `.github/workflows/deploy.yml`.
 
 3. Включите Actions: вкладка **Actions** → разрешить workflows. Workflow `sync-news.yml` запускается каждые 2 часа и по кнопке **Run workflow**.
 
