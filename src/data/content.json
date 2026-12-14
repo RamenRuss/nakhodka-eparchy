@@ -1,0 +1,28 @@
+{
+  "main": [
+    { "slug": "segodnya", "title": "Сегодня" },
+    { "slug": "arhiv", "title": "Архив новостей" },
+    { "slug": "banner", "title": "Наш баннер" },
+    { "slug": "recommend", "title": "Рекомендуем" },
+    { "slug": "karta-sajta", "title": "Карта сайта" }
+  ],
+  "eparchy": [
+    { "slug": "o-eparkhii", "title": "О епархии" },
+    { "slug": "dukhovenstvo", "title": "Духовенство" },
+    { "slug": "fotoalbom", "title": "Фотоальбом" },
+    { "slug": "videoalbom", "title": "Видеоальбом" },
+    { "slug": "kontakty", "title": "Контакты" },
+    { "slug": "tainstva", "title": "Таинства" },
+    { "slug": "biblioteka", "title": "Библиотека" },
+    { "slug": "sotsialnaya-deyatelnost", "title": "Социальная деятельность" },
+    { "slug": "pravoslavnoe-molodezhnoe-dvizhenie", "title": "Православное молодёжное движение" },
+    { "slug": "palomnichestv", "title": "Паломничество" }
+  ],
+  "cathedral": [
+    { "slug": "o-khrame", "title": "О храме" },
+    { "slug": "svyatyni-khrama", "title": "Святыни храма" },
+    { "slug": "raspisanie-bogosluzhenij", "title": "Расписание богослужений" },
+    { "slug": "v-internete", "title": "В интернете" },
+    { "slug": "nuzhna-pomoshch", "title": "Нужна помощь" }
+  ]
+}

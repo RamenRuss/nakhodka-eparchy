@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#27455a">
+  <meta name="description" content="Официальный сайт Находкинской епархии Русской Православной Церкви: новости, расписание богослужений, Казанский кафедральный собор, храмы и приходы Приморского края.">
+  <meta property="og:site_name" content="Находкинская епархия">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Находкинская епархия</title>
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Диагностика: если скрипты сайта не загрузились (404, блокировка, ошибка),
+       вместо пустой белой страницы показываем понятное сообщение. -->
+  <script>
+    (function () {
+      function show(text, detail) {
+        var app = document.getElementById('app');
+        if (!app || app.childElementCount > 0) return;
+        app.innerHTML =
+          '<div style="max-width:720px;margin:64px auto;padding:0 24px;font:18px/1.6 Georgia,serif;color:#1f2a33">' +
+          '<h1 style="color:#27455a;font-size:26px;margin:0 0 12px">Сайт не загрузился</h1>' +
+          '<p style="margin:0 0 8px">' + text + '</p>' +
+          '<p style="margin:0;color:#555;font-size:15px;word-break:break-all">' + detail + '</p>' +
+          '</div>';
+      }
+      window.addEventListener('error', function (event) {
+        var t = event.target;
+        if (t && t !== window && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) {
+          show('Не удалось загрузить файл сайта. Обычно это значит, что на хостинг загружена неполная или старая сборка.',
+            (t.src || t.href));
+        } else if (event.message) {
+          show('Ошибка при запуске сайта.', event.message);
+        }
+      }, true);
+      window.addEventListener('unhandledrejection', function (event) {
+        var reason = event.reason && (event.reason.stack || event.reason.message || String(event.reason));
+        show('Ошибка при запуске сайта.', reason || 'неизвестная ошибка');
+      });
+    })();
+  </script>
+
+  <noscript>
+    <div style="max-width:720px;margin:64px auto;padding:0 24px;font:18px/1.6 Georgia,serif;color:#1f2a33">
+      <h1 style="color:#27455a">Находкинская епархия</h1>
+      <p>Для просмотра сайта нужен JavaScript. Контакты епархиального управления: г. Находка, Находкинский проспект, 33; телефон +7 (4236) 68-61-81; почта info-npeu@mail.ru.</p>
+      <p>Действующий сайт епархии: <a href="http://rpcne.ru/">rpcne.ru</a>.</p>
+    </div>
+  </noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+/* ==========================================================================
+   ПЕЧАТЬ
+   --------------------------------------------------------------------------
+   Печатается только содержание страницы: без шапки, меню, подвала, боковых
+   блоков, кнопок и интерактивных элементов.
+   ========================================================================== */
+
+@page {
+  margin: 16mm;
+}
+
+@media print {
+  :root {
+    --c-ink: #000;
+    --c-ink-soft: #111;
+    --c-muted: #333;
+    --c-primary: #000;
+    --c-primary-strong: #000;
+    --c-primary-soft: #666;
+    --c-primary-tint: #f0f0f0;
+    --c-primary-wash: #f7f7f7;
+    --c-surface: #fff;
+    --c-surface-alt: #fff;
+    --c-line: #999;
+    --c-line-strong: #777;
+    --c-accent: #000;
+    --c-accent-strong: #000;
+    --c-accent-soft: #ddd;
+    --c-on-dark: #000;
+    --c-on-dark-muted: #222;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  .topbar,
+  .header,
+  .footer,
+  .to-top,
+  .skip-link,
+  .lightbox,
+  .search-panel,
+  .page-side,
+  .subnav,
+  .crumbs,
+  .filters,
+  .pager,
+  .share,
+  .buttons,
+  .btn,
+  .notfound__actions,
+  .reveal,
+  nav {
+    display: none !important;
+  }
+
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  .band,
+  .pagehead,
+  .hero,
+  .quick {
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+    color: #000 !important;
+  }
+
+  .pagehead {
+    margin-bottom: 10mm;
+    padding-bottom: 4mm !important;
+    border-bottom: 1pt solid #000 !important;
+  }
+
+  .pagehead h1,
+  .pagehead .lead,
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: #000 !important;
+  }
+
+  .pagehead .lead {
+    margin-top: 3mm;
+  }
+
+  .inner {
+    display: block;
+    padding: 0;
+  }
+
+  .inner--wide,
+  .article {
+    max-width: none;
+  }
+
+  .prose > * + * {
+    margin-top: 4mm;
+  }
+
+  .prose h2 {
+    margin-top: 7mm;
+    padding-bottom: 1mm;
+    border-bottom: 0.5pt solid #999;
+    break-after: avoid;
+  }
+
+  .prose h3 {
+    margin-top: 5mm;
+    break-after: avoid;
+  }
+
+  .facts,
+  .req-list {
+    border-top: 1pt solid #000;
+  }
+
+  .facts dt,
+  .facts dd,
+  .req-list,
+  .contact-card,
+  .info-card,
+  .news-card,
+  .saint-card,
+  .parish-card,
+  .album-card,
+  .video-card,
+  .callout,
+  .note,
+  .figure,
+  .article__cover {
+    border-color: #999 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+
+  .article__cover img,
+  .figure img,
+  .parish-hero img,
+  .gallery img {
+    max-height: 80mm;
+    object-fit: contain;
+  }
+
+  .article__body > p:first-child::first-letter {
+    float: none;
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+  }
+
+  .article__body a[href^="http"]::after,
+  .prose a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
+    color: #444;
+    word-break: break-all;
+  }
+
+  .gallery,
+  .schedule-grid,
+  .photo-strip {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3mm;
+  }
+
+  .news-grid,
+  .cardgrid,
+  .parish-grid,
+  .album-grid,
+  .video-grid,
+  .saints-grid,
+  .sitemap {
+    display: block;
+  }
+
+  .news-grid > *,
+  .cardgrid > *,
+  .parish-grid > *,
+  .album-grid > *,
+  .video-grid > *,
+  .saints-grid > *,
+  .timeline li,
+  .figure,
+  .accordion details,
+  .callout {
+    break-inside: avoid;
+  }
+
+  .news-card,
+  .info-card,
+  .parish-card,
+  .album-card,
+  .video-card,
+  .saint-card,
+  .contact-card,
+  .callout,
+  .note {
+    margin-bottom: 4mm;
+    padding: 3mm 0;
+  }
+
+  .accordion details {
+    border-bottom: 0.5pt solid #999;
+  }
+
+  .accordion details > summary {
+    font-weight: 700;
+    cursor: default;
+  }
+
+  .accordion details:not([open]) > .accordion__body {
+    display: block;
+  }
+
+  .timeline::before,
+  .timeline li::before,
+  .ornament,
+  .eyebrow::before {
+    display: none;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .notfound {
+    padding: 20mm 0;
+  }
+
+  .notfound__code {
+    color: #999 !important;
+  }
+}
