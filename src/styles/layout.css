@@ -640,6 +640,29 @@
     display: none;
   }
 
+  /* верхняя строка: все ссылки в одну линию, при нехватке — горизонтальная прокрутка */
+  .topbar__inner {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .topbar__inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .topbar__links {
+    flex-wrap: nowrap;
+    gap: 4px 12px;
+    font-size: 12px;
+    padding-inline: 2px;
+  }
+
+  .topbar a {
+    white-space: nowrap;
+  }
+
   .footer__top {
     grid-template-columns: 1fr;
     gap: var(--space-6);
