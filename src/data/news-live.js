@@ -3,10 +3,25 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 43.
+   Добавлено новостей: 44.
    ========================================================================== */
 
 export const liveNews = [
+  {
+    slug: "4042-18-12-2026g-episkop-nikolaj-sovershil-vsenoshchnoe-bdenie-v-kanun-dnya-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh",
+    date: "2026-12-18",
+    title: "Епископ Николай совершил Всенощное бдение в канун дня памяти святителя Николая, архиепископа Мир Ликийских",
+    excerpt: "Вечером, 18 декабря 2026 года, в канун дня памяти святителя Николая Чудотворца, Преосвященнейший Николай, епископ Находкинский и Преображенский возглавил всенощное бдение с литией…",
+    image: "images/news/4042.jpg",
+    views: 40,
+    tags: ["Архиерей","Богослужение"],
+    body: [
+      "Вечером, 18 декабря 2026 года, в канун дня памяти святителя Николая Чудотворца, Преосвященнейший Николай, епископ Находкинский и Преображенский возглавил всенощное бдение с литией в Казанском Кафедральном соборе г. Находки. Чин литии, по благословению епископа Николая, воглавил иерей Виталий Шаркеев.",
+      "Владыке сослужили клирики собора.",
+      "За богослужением был прочитан акафист святителю Николаю.",
+      "На утрене, после чтения Евангелия, епископ Николай совершил помазание верующих благословенным елеем.",
+    ],
+  },
   {
     slug: "4041-17-12-2026g-v-nakhodkinskoj-eparkhii-sostoyalas-zasedanie-metodicheskogo-ob-edineniya-uchitelej",
     date: "2026-12-17",
@@ -773,32 +788,19 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4041-17-12-2026g-v-nakhodkinskoj-eparkhii-sostoyalas-zasedanie-metodicheskogo-ob-edineniya-uchitelej": [
-    "images/news/4041/01.jpg",
-    "images/news/4041/02.jpg",
-    "images/news/4041/03.jpg",
-    "images/news/4041/04.jpg",
-    "images/news/4041/05.jpg",
-    "images/news/4041/06.jpg",
-    "images/news/4041/07.jpg",
-    "images/news/4041/08.jpg",
-    "images/news/4041/09.jpg",
-  ],
-  "4039-17-12-2026g-soyuz-veteranov-svo-provjol-urok-muzhestva-dlya-kursantov-dalnevostochnogo-morekhodnogo-uchilishcha-v-ramkakh-proekta-pomnim-istoriyu-sokhranyaem-traditsii": [
-    "images/news/4039/01.jpg",
-    "images/news/4039/02.jpg",
-    "images/news/4039/03.jpg",
-    "images/news/4039/04.jpg",
-  ],
-  "4040-17-12-2026g-podpisano-soglashenie-o-sotrudnichestve-nakhodkinskoj-eparkhii-i-soyuza-veteranov-svo-po-primorskomu-krayu": [
-    "images/news/4040/01.jpg",
-    "images/news/4040/02.jpg",
-    "images/news/4040/03.jpg",
-    "images/news/4040/04.jpg",
-    "images/news/4040/05.jpg",
-    "images/news/4040/06.jpg",
-    "images/news/4040/07.jpg",
-    "images/news/4040/08.jpg",
-    "images/news/4040/09.jpg",
+  "4042-18-12-2026g-episkop-nikolaj-sovershil-vsenoshchnoe-bdenie-v-kanun-dnya-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh": [
+    "images/news/4042/01.jpg",
+    "images/news/4042/02.jpg",
+    "images/news/4042/03.jpg",
+    "images/news/4042/04.jpg",
+    "images/news/4042/05.jpg",
+    "images/news/4042/06.jpg",
+    "images/news/4042/07.jpg",
+    "images/news/4042/08.jpg",
+    "images/news/4042/09.jpg",
+    "images/news/4042/10.jpg",
+    "images/news/4042/11.jpg",
+    "images/news/4042/12.jpg",
+    "images/news/4042/13.jpg",
   ],
 };
