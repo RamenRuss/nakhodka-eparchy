@@ -3,10 +3,38 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 44.
+   Добавлено новостей: 46.
    ========================================================================== */
 
 export const liveNews = [
+  {
+    slug: "4044-19-12-2026g-v-den-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-sovershil-bozhestvennuyu-liturgiyu-v-khrame-v-chest-nikolaya-chudotvortsa-p-nikolaevka",
+    date: "2026-12-19",
+    title: "В день памяти святителя Николая, архиепископа Мир Ликийских, епископ Находкинский и Преображенский Николай совершил Божественную литургию в храме в честь Николая Чудотворца п. Николаевка",
+    excerpt: "19 декабря, в день памяти святителя Николая, архиепископа Мир Ликийских, Чудотворца, в храме в честь святого Николая Угодника п. Николаевка, Божественную литургию возглавил…",
+    image: "images/news/4044.jpg",
+    views: 23,
+    tags: ["Архиерей","Богослужение"],
+    body: [
+      "19 декабря, в день памяти святителя Николая, архиепископа Мир Ликийских, Чудотворца, в храме в честь святого Николая Угодника п. Николаевка, Божественную литургию возглавил епископ Находкинский и Преображенский Николай.",
+      "За богослужением епископу Николаю сослужили: настоятель храма иерей Андрей Шкулипа; протоиерей Павел Петрунин, настоятель храма в честь иконы Божией Матери Казанская с. Казанка; иерей Андрей Калнин, ключарь Казанского собора г. Находки; иерей Иоанн Гречишников, настоятель храма Живоначальной Троицы п. Врангель.",
+      "По заамвонной молитве был совершен праздничный молебен святителю Николаю, после которого епископ Николай поздравил отца настоятеля и всех присутствующих с престольным праздником и обратился к молящимся с архиерейским словом. Владыка отметил, что святитель Николай воспринял главные христианские добродетели – любовь к Богу и ближнему, он стяжал подлинное смирение и показал путь к истинной святости.",
+      "В ответном слове иерей Андрей поблагодарил Владыку за архипастырский визит и преподнес ему букет цветов.",
+    ],
+  },
+  {
+    slug: "4043-18-12-2026g-prazdnichnoe-ubranstvo-sobor-kazanskoj-ikony-bozhiej-materi-ukrasili-rozhdestvenskimi-elyami",
+    date: "2026-12-18",
+    title: "Праздничное убранство: собор Казанской иконы Божией Матери украсили рождественскими елями",
+    excerpt: "В соборе Казанской иконы Божией Матери г. Находки завершено праздничное оформление рождественских елей. Трёхметровые пышные ели украсили нижний храм — их нарядили крупными шарами…",
+    image: "images/news/4043.jpg",
+    views: 26,
+    tags: ["Епархия"],
+    body: [
+      "В соборе Казанской иконы Божией Матери г. Находки завершено праздничное оформление рождественских елей. Трёхметровые пышные ели украсили нижний храм — их нарядили крупными шарами и светящимися гирляндами. Украсили вход в храм и большую ёлку возле часовни Пантелеймона Целителя, елочки возле иконной лавки и детскую фотозону.",
+      "Благодарим кафе‑кондитерскую «Соловей», Альбину Васильевну Соловьёву и дизайнеров‑оформителей за подаренную праздничную атмосферу. Пусть благоукрашение радует всех, кто приходит в храм Божий в зимние праздники и в Рождество Христово.",
+    ],
+  },
   {
     slug: "4042-18-12-2026g-episkop-nikolaj-sovershil-vsenoshchnoe-bdenie-v-kanun-dnya-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh",
     date: "2026-12-18",
@@ -788,19 +816,45 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4042-18-12-2026g-episkop-nikolaj-sovershil-vsenoshchnoe-bdenie-v-kanun-dnya-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh": [
-    "images/news/4042/01.jpg",
-    "images/news/4042/02.jpg",
-    "images/news/4042/03.jpg",
-    "images/news/4042/04.jpg",
-    "images/news/4042/05.jpg",
-    "images/news/4042/06.jpg",
-    "images/news/4042/07.jpg",
-    "images/news/4042/08.jpg",
-    "images/news/4042/09.jpg",
-    "images/news/4042/10.jpg",
-    "images/news/4042/11.jpg",
-    "images/news/4042/12.jpg",
-    "images/news/4042/13.jpg",
+  "4044-19-12-2026g-v-den-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-sovershil-bozhestvennuyu-liturgiyu-v-khrame-v-chest-nikolaya-chudotvortsa-p-nikolaevka": [
+    "images/news/4044/01.jpg",
+    "images/news/4044/02.jpg",
+    "images/news/4044/03.jpg",
+    "images/news/4044/04.jpg",
+    "images/news/4044/05.jpg",
+    "images/news/4044/06.jpg",
+    "images/news/4044/07.jpg",
+    "images/news/4044/08.jpg",
+    "images/news/4044/09.jpg",
+    "images/news/4044/10.jpg",
+    "images/news/4044/11.jpg",
+    "images/news/4044/12.jpg",
+    "images/news/4044/13.jpg",
+    "images/news/4044/14.jpg",
+    "images/news/4044/15.jpg",
+    "images/news/4044/16.jpg",
+    "images/news/4044/17.jpg",
+    "images/news/4044/18.jpg",
+    "images/news/4044/19.jpg",
+    "images/news/4044/20.jpg",
+    "images/news/4044/21.jpg",
+    "images/news/4044/22.jpg",
+    "images/news/4044/23.jpg",
+  ],
+  "4043-18-12-2026g-prazdnichnoe-ubranstvo-sobor-kazanskoj-ikony-bozhiej-materi-ukrasili-rozhdestvenskimi-elyami": [
+    "images/news/4043/01.jpg",
+    "images/news/4043/02.jpg",
+    "images/news/4043/03.jpg",
+    "images/news/4043/04.jpg",
+    "images/news/4043/05.jpg",
+    "images/news/4043/06.jpg",
+    "images/news/4043/07.jpg",
+    "images/news/4043/08.jpg",
+    "images/news/4043/09.jpg",
+    "images/news/4043/10.jpg",
+    "images/news/4043/11.jpg",
+    "images/news/4043/12.jpg",
+    "images/news/4043/13.jpg",
+    "images/news/4043/14.jpg",
   ],
 };
