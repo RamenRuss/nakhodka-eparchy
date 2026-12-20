@@ -3,10 +3,27 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 47.
+   Добавлено новостей: 48.
    ========================================================================== */
 
 export const liveNews = [
+  {
+    slug: "4046-20-12-2026g-molben-na-sozidanie-khrama-sovershen-svt-nikolaya-proshel-v-g-bolshoj-kamen",
+    date: "2026-12-20",
+    title: "Молбен на созидание нового храма свт. Николая совершен в г. Большой Камень",
+    excerpt: "19 декабря, после Божественной литургии, на территории воинской части судоремонтного завода г. Большой Камень был совершен молебен на начало строительства храма в честь святителя…",
+    image: "images/news/4046.jpg",
+    views: 41,
+    tags: ["Архиерей","Богослужение"],
+    body: [
+      "19 декабря, после Божественной литургии, на территории воинской части судоремонтного завода г. Большой Камень был совершен молебен на начало строительства храма в честь святителя Николая, архиепископа Мир Ликийских, Чудотворца.",
+      "Храм будет возведён по благословению епископа Находкинского и Преображнского Николая.",
+      "Молебен совершил настоятель храма ап. Петра г. Большой Камень, иерей Владислав Матвеев.",
+      "В молебне приняли участие прихожане храма и военнослужащие военно-морского гарнизона г. Большой Камень.",
+      "По завершении молебна был освящен участок под строительство храма.",
+      "По окончании молебна с приветственным словом к присутствующим обратился иерей Владислав, он поздравил молящихся с началом строительства нового храма.",
+    ],
+  },
   {
     slug: "4045-20-12-2026g-v-nedelyu-29-yu-po-pyatidesyatnitse-episkop-nakhodkinskij-i-preobrazhenskij-sovershil-bozhestvennuyu-liturgiyu-v-khrame-uspeniya-bozhiej-materi-s-vladimiro-aleksandrovskoe",
     date: "2026-12-20",
@@ -830,24 +847,18 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4045-20-12-2026g-v-nedelyu-29-yu-po-pyatidesyatnitse-episkop-nakhodkinskij-i-preobrazhenskij-sovershil-bozhestvennuyu-liturgiyu-v-khrame-uspeniya-bozhiej-materi-s-vladimiro-aleksandrovskoe": [
-    "images/news/4045/01.jpg",
-    "images/news/4045/02.jpg",
-    "images/news/4045/03.jpg",
-    "images/news/4045/04.jpg",
-    "images/news/4045/05.jpg",
-    "images/news/4045/06.jpg",
-    "images/news/4045/07.jpg",
-    "images/news/4045/08.jpg",
-    "images/news/4045/09.jpg",
-    "images/news/4045/10.jpg",
-    "images/news/4045/11.jpg",
-    "images/news/4045/12.jpg",
-    "images/news/4045/13.jpg",
-    "images/news/4045/14.jpg",
-    "images/news/4045/15.jpg",
-    "images/news/4045/16.jpg",
-    "images/news/4045/17.jpg",
-    "images/news/4045/18.jpg",
+  "4046-20-12-2026g-molben-na-sozidanie-khrama-sovershen-svt-nikolaya-proshel-v-g-bolshoj-kamen": [
+    "images/news/4046/01.jpg",
+    "images/news/4046/02.jpg",
+    "images/news/4046/03.jpg",
+    "images/news/4046/04.jpg",
+    "images/news/4046/05.jpg",
+    "images/news/4046/06.jpg",
+    "images/news/4046/07.jpg",
+    "images/news/4046/08.jpg",
+    "images/news/4046/09.jpg",
+    "images/news/4046/10.jpg",
+    "images/news/4046/11.jpg",
+    "images/news/4046/12.jpg",
   ],
 };
