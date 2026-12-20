@@ -3,10 +3,24 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 46.
+   Добавлено новостей: 47.
    ========================================================================== */
 
 export const liveNews = [
+  {
+    slug: "4045-20-12-2026g-v-nedelyu-29-yu-po-pyatidesyatnitse-episkop-nakhodkinskij-i-preobrazhenskij-sovershil-bozhestvennuyu-liturgiyu-v-khrame-uspeniya-bozhiej-materi-s-vladimiro-aleksandrovskoe",
+    date: "2026-12-20",
+    title: "В Неделю 29-ю по Пятидесятнице епископ Находкинский и Преображенский совершил Божественную литургию в храме Успения Божией Матери с. Владимиро-Александровское",
+    excerpt: "20 декабря, неделю 29-ю по Пятидесятнице, в день памяти свт. Амвросия, епископа Медиоланского и прп. Нила Столобенского, епископ Находкинский и Преображенский Николай совершил…",
+    image: "images/news/4045.jpg",
+    views: 22,
+    tags: ["Архиерей","Богослужение"],
+    body: [
+      "20 декабря, неделю 29-ю по Пятидесятнице, в день памяти свт. Амвросия, епископа Медиоланского и прп. Нила Столобенского, епископ Находкинский и Преображенский Николай совершил Божественную литургию в Свято-Успенском храме с.Владимиро-Александровское.",
+      "Архипастырю сослужил иерей Андрей Калнин, ключарь Казанского Кафедрального собора г. Находки. На сугубой ектении были вознесены особые прошения о Святой Руси.",
+      "По окончании богослужения епископ Николай сугубо поздравил причастников с пинятием Святых Христовых Таин и обратился к прихожанам храма с архиерейским словом, в котором рассказал о земной жизни свт. Амвросия Медиоланского и прп. Нила Столобенского.",
+    ],
+  },
   {
     slug: "4044-19-12-2026g-v-den-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-sovershil-bozhestvennuyu-liturgiyu-v-khrame-v-chest-nikolaya-chudotvortsa-p-nikolaevka",
     date: "2026-12-19",
@@ -816,45 +830,24 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4044-19-12-2026g-v-den-pamyati-svyatitelya-nikolaya-arkhiepiskopa-mir-likijskikh-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-sovershil-bozhestvennuyu-liturgiyu-v-khrame-v-chest-nikolaya-chudotvortsa-p-nikolaevka": [
-    "images/news/4044/01.jpg",
-    "images/news/4044/02.jpg",
-    "images/news/4044/03.jpg",
-    "images/news/4044/04.jpg",
-    "images/news/4044/05.jpg",
-    "images/news/4044/06.jpg",
-    "images/news/4044/07.jpg",
-    "images/news/4044/08.jpg",
-    "images/news/4044/09.jpg",
-    "images/news/4044/10.jpg",
-    "images/news/4044/11.jpg",
-    "images/news/4044/12.jpg",
-    "images/news/4044/13.jpg",
-    "images/news/4044/14.jpg",
-    "images/news/4044/15.jpg",
-    "images/news/4044/16.jpg",
-    "images/news/4044/17.jpg",
-    "images/news/4044/18.jpg",
-    "images/news/4044/19.jpg",
-    "images/news/4044/20.jpg",
-    "images/news/4044/21.jpg",
-    "images/news/4044/22.jpg",
-    "images/news/4044/23.jpg",
-  ],
-  "4043-18-12-2026g-prazdnichnoe-ubranstvo-sobor-kazanskoj-ikony-bozhiej-materi-ukrasili-rozhdestvenskimi-elyami": [
-    "images/news/4043/01.jpg",
-    "images/news/4043/02.jpg",
-    "images/news/4043/03.jpg",
-    "images/news/4043/04.jpg",
-    "images/news/4043/05.jpg",
-    "images/news/4043/06.jpg",
-    "images/news/4043/07.jpg",
-    "images/news/4043/08.jpg",
-    "images/news/4043/09.jpg",
-    "images/news/4043/10.jpg",
-    "images/news/4043/11.jpg",
-    "images/news/4043/12.jpg",
-    "images/news/4043/13.jpg",
-    "images/news/4043/14.jpg",
+  "4045-20-12-2026g-v-nedelyu-29-yu-po-pyatidesyatnitse-episkop-nakhodkinskij-i-preobrazhenskij-sovershil-bozhestvennuyu-liturgiyu-v-khrame-uspeniya-bozhiej-materi-s-vladimiro-aleksandrovskoe": [
+    "images/news/4045/01.jpg",
+    "images/news/4045/02.jpg",
+    "images/news/4045/03.jpg",
+    "images/news/4045/04.jpg",
+    "images/news/4045/05.jpg",
+    "images/news/4045/06.jpg",
+    "images/news/4045/07.jpg",
+    "images/news/4045/08.jpg",
+    "images/news/4045/09.jpg",
+    "images/news/4045/10.jpg",
+    "images/news/4045/11.jpg",
+    "images/news/4045/12.jpg",
+    "images/news/4045/13.jpg",
+    "images/news/4045/14.jpg",
+    "images/news/4045/15.jpg",
+    "images/news/4045/16.jpg",
+    "images/news/4045/17.jpg",
+    "images/news/4045/18.jpg",
   ],
 };
