@@ -3,7 +3,7 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 53.
+   Добавлено новостей: 54.
    ========================================================================== */
 
 export const liveNews = [
@@ -935,6 +935,21 @@ export const liveNews = [
     ],
   },
   {
+    slug: "4052-27-12-2025g-v-nedelyu-30-yu-po-pyatidesyatnitse-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-sovershil-bozhestvennuyu-liturgiyu-v-kazanskom-kafedralnom-sobore-g-nakhodki",
+    date: "2025-12-27",
+    title: "В неделю 30-ю по Пятидесятнице епископ Находкинский и Преображенский Николай совершил Божественную литургию в Казанском Кафедральном соборе г. Находки",
+    excerpt: "В Неделю 29-ю по Пятидесятнице, день памяти святых праотец, епископ Находкинский и Преображенский Николай возглавил Божественную литургию в Казанском Кафедральном соборе г.…",
+    image: "images/news/4052.jpg",
+    views: 25,
+    tags: ["Архиерей","Богослужение"],
+    body: [
+      "В Неделю 29-ю по Пятидесятнице, день памяти святых праотец, епископ Находкинский и Преображенский Николай возглавил Божественную литургию в Казанском Кафедральном соборе г. Находки.",
+      "Его Преосвященству сослужили: иерей Виталий Шаркеев; иерей Андрей Попов и иерей Илия Гречишников.",
+      "После сугубой ектении Владыка вознес молитву о мире.",
+      "Проповедь на запричастном стихе произнес иерей Виталий Шаркеев.",
+    ],
+  },
+  {
     slug: "4009-20-11-20206g-svyashchennik-rasskazal-starsheklassnikam-dunaya-o-sluzhenii-svyatitelya-innokentiya-apostola-dalnego-vostoka",
     date: "2020-11-20",
     title: "Священник рассказал старшеклассникам Дуная о служении святителя Иннокентия, апостола Дальнего Востока",
@@ -952,11 +967,25 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4051-26-12-2026g-episkop-nikolaj-vozglavil-vsenoshchnoe-bdenie": [
-    "images/news/4051/01.jpg",
-    "images/news/4051/02.jpg",
-    "images/news/4051/03.jpg",
-    "images/news/4051/04.jpg",
-    "images/news/4051/05.jpg",
+  "4052-27-12-2025g-v-nedelyu-30-yu-po-pyatidesyatnitse-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-sovershil-bozhestvennuyu-liturgiyu-v-kazanskom-kafedralnom-sobore-g-nakhodki": [
+    "images/news/4052/01.jpg",
+    "images/news/4052/02.jpg",
+    "images/news/4052/03.jpg",
+    "images/news/4052/04.jpg",
+    "images/news/4052/05.jpg",
+    "images/news/4052/06.jpg",
+    "images/news/4052/07.jpg",
+    "images/news/4052/08.jpg",
+    "images/news/4052/09.jpg",
+    "images/news/4052/10.jpg",
+    "images/news/4052/11.jpg",
+    "images/news/4052/12.jpg",
+    "images/news/4052/13.jpg",
+    "images/news/4052/14.jpg",
+    "images/news/4052/15.jpg",
+    "images/news/4052/16.jpg",
+    "images/news/4052/17.jpg",
+    "images/news/4052/18.jpg",
+    "images/news/4052/19.jpg",
   ],
 };
