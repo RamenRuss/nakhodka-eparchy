@@ -3,10 +3,24 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 54.
+   Добавлено новостей: 55.
    ========================================================================== */
 
 export const liveNews = [
+  {
+    slug: "4053-27-12-2026g-sotrudniki-konditerskoj-solovej-pobyvali-na-ekskursii-v-khrame-maksima-ispovednika",
+    date: "2026-12-27",
+    title: "Сотрудники кондитерской «Соловей» побывали на экскурсии в храме Максима Исповедника",
+    excerpt: "Сотрудники городской кондитерской «Соловей» посетили с экскурсией храм Максима Исповедника. Просветительскую встречу провёл руководитель миссионерского отдела иерей Виталий…",
+    image: "images/news/4053.jpg",
+    views: 21,
+    tags: ["Епархия"],
+    body: [
+      "Сотрудники городской кондитерской «Соловей» посетили с экскурсией храм Максима Исповедника. Просветительскую встречу провёл руководитель миссионерского отдела иерей Виталий Шаркеев.",
+      "В ходе экскурсии гости познакомились с историей храма, особенностями его архитектурного облика и внутреннего убранства. Участники отметили, что храм по праву считается одним из украшений города.",
+      "Подобные встречи помогают жителям ближе узнать духовное и культурное наследие своего города.",
+    ],
+  },
   {
     slug: "4051-26-12-2026g-episkop-nikolaj-vozglavil-vsenoshchnoe-bdenie",
     date: "2026-12-26",
@@ -967,25 +981,12 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4052-27-12-2025g-v-nedelyu-30-yu-po-pyatidesyatnitse-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-sovershil-bozhestvennuyu-liturgiyu-v-kazanskom-kafedralnom-sobore-g-nakhodki": [
-    "images/news/4052/01.jpg",
-    "images/news/4052/02.jpg",
-    "images/news/4052/03.jpg",
-    "images/news/4052/04.jpg",
-    "images/news/4052/05.jpg",
-    "images/news/4052/06.jpg",
-    "images/news/4052/07.jpg",
-    "images/news/4052/08.jpg",
-    "images/news/4052/09.jpg",
-    "images/news/4052/10.jpg",
-    "images/news/4052/11.jpg",
-    "images/news/4052/12.jpg",
-    "images/news/4052/13.jpg",
-    "images/news/4052/14.jpg",
-    "images/news/4052/15.jpg",
-    "images/news/4052/16.jpg",
-    "images/news/4052/17.jpg",
-    "images/news/4052/18.jpg",
-    "images/news/4052/19.jpg",
+  "4053-27-12-2026g-sotrudniki-konditerskoj-solovej-pobyvali-na-ekskursii-v-khrame-maksima-ispovednika": [
+    "images/news/4053/01.jpg",
+    "images/news/4053/02.jpg",
+    "images/news/4053/03.jpg",
+    "images/news/4053/04.jpg",
+    "images/news/4053/05.jpg",
+    "images/news/4053/06.jpg",
   ],
 };
