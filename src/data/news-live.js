@@ -3,10 +3,25 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 56.
+   Добавлено новостей: 57.
    ========================================================================== */
 
 export const liveNews = [
+  {
+    slug: "4055-1-01-2027g-v-noch-s-31-dekabrya-na-1-yanvarya-v-kazanskom-kafedralnom-sobore-g-nakhodki-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-vozglavil-bozhestvennuyu-liturgiyu",
+    date: "2027-01-01",
+    title: "В ночь с 31 декабря на 1 января в Казанском Кафедральном соборе г. Находки епископ Находкинский и Преображенский Николай возглавил Божественную литургию",
+    excerpt: "В ночь с 31 декабря на 1 января в Казанском Кафедральном соборе г. Находки епископ Находкинский и Преображенский Николай возглавил Божественную литургию иерейским чином.",
+    image: "images/news/4055.jpg",
+    views: 16,
+    tags: ["Архиерей","Богослужение"],
+    body: [
+      "В ночь с 31 декабря на 1 января в Казанском Кафедральном соборе г. Находки епископ Находкинский и Преображенский Николай возглавил Божественную литургию иерейским чином.",
+      "Его Преосвященству сослужили: иерей Иоанн Капитанюк, настоятель храма Рождества Господня г. Находки; иерей Андрей Попов и иеромонах Ермоген (Крещенко).",
+      "За богослужением верующие вознесли ко Господу молитвы, в которых поблагодарили Бога за Его милости, проявленные в уходящем году.",
+      "По окончании богослужения иерей Андрей поздравил верующих с Новым годом и пожелал Божьего благословения на будущие свершения.",
+    ],
+  },
   {
     slug: "4053-27-12-2026g-sotrudniki-konditerskoj-solovej-pobyvali-na-ekskursii-v-khrame-maksima-ispovednika",
     date: "2026-12-27",
@@ -996,8 +1011,21 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4054-26-12-2026g-beseda-svyashchennika-so-shkolnikami-rozhdestvo-khristovo-zachem-bog-stal-chelovekom": [
-    "images/news/4054/01.jpg",
-    "images/news/4054/02.jpg",
+  "4055-1-01-2027g-v-noch-s-31-dekabrya-na-1-yanvarya-v-kazanskom-kafedralnom-sobore-g-nakhodki-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-vozglavil-bozhestvennuyu-liturgiyu": [
+    "images/news/4055/01.jpg",
+    "images/news/4055/02.jpg",
+    "images/news/4055/03.jpg",
+    "images/news/4055/04.jpg",
+    "images/news/4055/05.jpg",
+    "images/news/4055/06.jpg",
+    "images/news/4055/07.jpg",
+    "images/news/4055/08.jpg",
+    "images/news/4055/09.jpg",
+    "images/news/4055/10.jpg",
+    "images/news/4055/11.jpg",
+    "images/news/4055/12.jpg",
+    "images/news/4055/13.jpg",
+    "images/news/4055/14.jpg",
+    "images/news/4055/15.jpg",
   ],
 };
