@@ -3,10 +3,26 @@
    --------------------------------------------------------------------------
    Файл генерируется скриптом: npm run sync
    Вручную не редактируйте — изменения будут перезаписаны.
-   Добавлено новостей: 57.
+   Добавлено новостей: 58.
    ========================================================================== */
 
 export const liveNews = [
+  {
+    slug: "4056-2-01-2027g-vospitanniki-kruzhka-masterskaya-sovremennogo-rukodeliya-posetili-khram-rozhdestva-khristova-g-nakhodki",
+    date: "2027-01-02",
+    title: "Воспитанники кружка «Мастерская современного рукоделия» посетили храм Рождества Христова г. Находки",
+    excerpt: "В рамках сотрудничества Находкинской епархии и МБУ ДО «ДДТ» в деле духовно-нравственного воспитания подрастающего поколения состоялась экскурсия для обучающихся кружка «Мастерская…",
+    image: "images/news/4056.jpg",
+    views: 12,
+    tags: ["Епархия"],
+    body: [
+      "В рамках сотрудничества Находкинской епархии и МБУ ДО «ДДТ» в деле духовно-нравственного воспитания подрастающего поколения состоялась экскурсия для обучающихся кружка «Мастерская современного рукоделия», под руководством педагога дополнительного образования Ярошенко Натальи Сергеевны, в храм Рождества Христова г. Находки.",
+      "Настоятель храма иерей Иоанн Капитанюк радушно встретил юных гостей и поведал им историю старейшей церкви нашего города. Ребята узнали о становлении прихода, архитектурных особенностях святыни и её значении в духовной жизни Находки.",
+      "После познавательной беседы отец Иоанн пригласил детей в трапезную, где за чашкой чая продолжилось общение. В теплой, домашней обстановке дети смогли задать вопросы священнику и поделиться своими впечатлениями.",
+      "Подобные встречи способствуют приобщению детей к традиционным духовным ценностям, формированию уважения к истории Церкви и культурному наследию родного края.",
+      "Находкинская епархия благодарит педагогов ДДТ за организацию экскурсии и надеется на дальнейшее развитие совместных просветительских проектов.",
+    ],
+  },
   {
     slug: "4055-1-01-2027g-v-noch-s-31-dekabrya-na-1-yanvarya-v-kazanskom-kafedralnom-sobore-g-nakhodki-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-vozglavil-bozhestvennuyu-liturgiyu",
     date: "2027-01-01",
@@ -1011,21 +1027,14 @@ export const liveNews = [
 ];
 
 export const liveGalleries = {
-  "4055-1-01-2027g-v-noch-s-31-dekabrya-na-1-yanvarya-v-kazanskom-kafedralnom-sobore-g-nakhodki-episkop-nakhodkinskij-i-preobrazhenskij-nikolaj-vozglavil-bozhestvennuyu-liturgiyu": [
-    "images/news/4055/01.jpg",
-    "images/news/4055/02.jpg",
-    "images/news/4055/03.jpg",
-    "images/news/4055/04.jpg",
-    "images/news/4055/05.jpg",
-    "images/news/4055/06.jpg",
-    "images/news/4055/07.jpg",
-    "images/news/4055/08.jpg",
-    "images/news/4055/09.jpg",
-    "images/news/4055/10.jpg",
-    "images/news/4055/11.jpg",
-    "images/news/4055/12.jpg",
-    "images/news/4055/13.jpg",
-    "images/news/4055/14.jpg",
-    "images/news/4055/15.jpg",
+  "4056-2-01-2027g-vospitanniki-kruzhka-masterskaya-sovremennogo-rukodeliya-posetili-khram-rozhdestva-khristova-g-nakhodki": [
+    "images/news/4056/01.jpg",
+    "images/news/4056/02.jpg",
+    "images/news/4056/03.jpg",
+    "images/news/4056/04.jpg",
+    "images/news/4056/05.jpg",
+    "images/news/4056/06.jpg",
+    "images/news/4056/07.jpg",
+    "images/news/4056/08.jpg",
   ],
 };
